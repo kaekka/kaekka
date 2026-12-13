@@ -70,6 +70,14 @@ I am an **Informatics student** focused on **Software Engineering**, **Frontend 
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaekka&layout=compact&theme=dark&bg_color=0D1117&border_color=3B537B&title_color=7DD3FC&text_color=E2E8F0" height="165" alt="Kaekka Top Languages" />
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kaekka/kaekka/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kaekka/kaekka/output/github-contribution-grid-snake.svg" />
+    <img alt="Kaekka GitHub Contribution Snake" src="https://raw.githubusercontent.com/kaekka/kaekka/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
 ---
 
 ## Achievements
